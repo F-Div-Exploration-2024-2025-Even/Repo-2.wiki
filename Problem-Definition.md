@@ -73,3 +73,6 @@ Design and develop a semi-automatic bat  handle threading machine that ensures u
 |5|Detecting the damaged threads amd alerting|
 |6|Sensing the bat|
 |7|Indicate that process has been completed to the user|
+
+### Problem definition version 1.3 :-
+Design and develop a semi-automatic bat handle threading machine that is compact (2ft × 2ft × 1ft) and lightweight (≤5 kg). It enhances grip durability by accommodating bats up to 36 inches and 2 kg with an adjustable threading speed (20–30 RPM) and tension (5–50 N). The machine senses bat dimensions to securely grip and uniformly rotate the bat, applying thread with consistent tension and spacing while detecting the start and end points accurately. Real-time adjustments through an intuitive user interface ensure safe, efficient operation, and its battery-powered design makes it portable.
