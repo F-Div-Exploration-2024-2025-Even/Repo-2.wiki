@@ -8,7 +8,7 @@
 |2|Portable or fixed machine?|Portable|objective|
 |3|Need a user friendly interface?|Yes , with basc controls|objective|
 |4|Time for threading?|3-5 minutes|constraint|
-|5|Space rerequired?|2ft * 2ft * 1ft|constraint|
+|5|Space required?|2ft * 2ft * 1ft|constraint|
 |6|Safety features?|Emergency stop and casing|objective|
 |7|Desired threading pattern|Spiral|objective|
 |8|Need thread tension control|Yes , for uniform threading|Function| 
@@ -31,3 +31,31 @@
 |3|Weight of Machine|It should be easy to carry and transportable|
 |4|Application of gum|Gum should be applied evenly before threading begins|
 |5|Material of thread|Thread material should be durable and suitable for bat handles|
+|6|cost|Machine should be built with minimum budget|
+
+## Identifying Client's Objectives
+### Step 1: Prepare a list of design objectives
+|Sl.No|Objectives|
+|-----|----------|
+|1|Bat grip and durability|
+|2|Machine should be portable|
+|3|Machine should be User-friendly|
+|4|Machine should consist emergency stop and casing|
+|5|Threading pattern should be spiral|
+|6|Machine should be Semi-automatic|
+
+### Problem definition version 1.1 :- 
+Design a semi-automatic bat handle threading machine that ensures uniform threading, enhances grip durability, and is portable, user-friendly, and safe.
+
+###  Identify constraints
+Step 1: Prepare a list of design constraints
+|Sl.No|constraints|
+|-----|-----------|
+|1|Machine should be less weighted|
+|2|Machine should only take about 3-5minutes complete threading of one handle of a bat|
+|3|Dimensions should be 2ft 2ft 1ft|
+|4|Machine should be able to thread a handle of bat which is about 36inches in length and 2kg weight|
+|5|Bat handle should be between 11.5 and 12.5 inches|
+|6|Threading speed of a machine should be 20-30rpm|
+|7|Threading accuracy should be 1mm|
+|8|Range of tension should be between 5-50N|
