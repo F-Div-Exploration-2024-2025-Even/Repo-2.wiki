@@ -59,3 +59,17 @@ Step 1: Prepare a list of design constraints
 |6|Threading speed of a machine should be 20-30rpm|
 |7|Threading accuracy should be 1mm|
 |8|Range of tension should be between 5-50N|
+
+### Problem definition version 1.2 :-
+Design and develop a semi-automatic bat  handle threading machine that ensures uniform threading, enhances grip durability, and is portable, user-friendly, and safe.. The machine should be compact (2ft * 2ft * 1ft), lightweight (≤5 kg) . It must accommodate bats upto 36 inches and 2kg length and weight respectively. The threading speed should be adjustable between 20 to 30 RPM, and the thread tension should range from 5 to 50 N
+
+## Establish Functions
+|Sl.No|Functions|
+|-----|---------|
+|1|Holding bat|
+|2|Rotating bat|
+|3|Applying gum|
+|4|Threading|
+|5|Detecting the damaged threads amd alerting|
+|6|Sensing the bat|
+|7|Indicate that process has been completed to the user|
