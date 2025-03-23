@@ -1,5 +1,6 @@
 ## Need Statement:
  A cricket academy in Bengaluru needs a specialized cricketing machine for player training. To increase the durability and grip of cricket bats, the academy needs a bat handle threading machine that ensures uniform threading, precise application of adhesive , and automatic stoppage after completion.  
+
 ## Questions and Answers
 |Sl.No|Questions|Answeers|Objective/Function/Constraint|
 |-----|---------|--------|-----------------------------|
@@ -22,4 +23,11 @@
 |17|How to ensure accurate thread application?|By using threading die/nozzle|Function|
 |18|What should be the range of the tension?|5 to 50N|constraint|
 
-
+## Basic Survey and requirements
+|Sl.No|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|1|Stability of machine|The machine should remain stable balanced while threading|
+|2|Duration of operation|The machine should complete one handle threading within a set time|
+|3|Weight of Machine|It should be easy to carry and transportable|
+|4|Application of gum|Gum should be applied evenly before threading begins|
+|5|Material of thread|Thread material should be durable and suitable for bat handles|
